@@ -230,6 +230,11 @@
             <label class="form-label">Kata Sandi</label>
             <input type="password" id="auth-password" name="password" class="form-input" required autocomplete="new-password" placeholder="Minimal 8 karakter">
           </div>
+
+          <div class="form-group">
+            <label class="form-label">Konfirmasi Kata Sandi</label>
+            <input type="password" name="password_confirmation" class="form-input" required autocomplete="new-password" placeholder="Ulangi kata sandi">
+          </div>
         @elseif($mode === 'login')
           <div class="form-group">
             <label class="form-label">Alamat Email</label>
